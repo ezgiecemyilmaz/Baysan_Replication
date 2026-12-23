@@ -1,0 +1,21 @@
+                          Overall                Q1                Q2
+Dependent Var.: turn_cum18_ballot turn_cum18_ballot turn_cum18_ballot
+                                                                     
+treat              0.0008 (0.001)     0.003 (0.004)    0.007. (0.004)
+_______________ _________________ _________________ _________________
+S.E.: Clustered            by: nn            by: nn            by: nn
+Observations                4,406             1,015             1,093
+R2                        0.31880           0.33352           0.30451
+Adj. R2                   0.31710           0.32822           0.29938
+
+                               Q3                Q4
+Dependent Var.: turn_cum18_ballot turn_cum18_ballot
+                                                   
+treat              -0.004 (0.003)    0.0007 (0.002)
+_______________ _________________ _________________
+S.E.: Clustered            by: nn            by: nn
+Observations                1,160             1,138
+R2                        0.19856           0.24318
+Adj. R2                   0.19299           0.23782
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1

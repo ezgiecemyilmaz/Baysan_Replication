@@ -1,0 +1,31 @@
+                           Overall                 Q1
+Dependent Var.: turnout_ref_ballot turnout_ref_ballot
+                                                     
+treat                0.002 (0.001)    -0.0001 (0.003)
+_______________ __________________ __________________
+S.E.: Clustered             by: nn             by: nn
+Observations                 3,992                919
+R2                         0.40142            0.40281
+Adj. R2                    0.39977            0.39756
+
+                                Q2                 Q3
+Dependent Var.: turnout_ref_ballot turnout_ref_ballot
+                                                     
+treat              0.006** (0.002)     0.0009 (0.002)
+_______________ __________________ __________________
+S.E.: Clustered             by: nn             by: nn
+Observations                   983              1,058
+R2                         0.38489            0.30094
+Adj. R2                    0.37984            0.29561
+
+                                Q4
+Dependent Var.: turnout_ref_ballot
+                                  
+treat                0.002 (0.002)
+_______________ __________________
+S.E.: Clustered             by: nn
+Observations                 1,032
+R2                         0.36136
+Adj. R2                    0.35637
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1

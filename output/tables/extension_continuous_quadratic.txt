@@ -1,0 +1,25 @@
+                     2017 Referendum 2018 President..
+Dependent Var.:        no_pct_ballot  no_cum18_ballot
+                                                     
+treat               -0.0073 (0.0082) -0.0050 (0.0082)
+treat x support_c    0.0002 (0.0006)  0.0004 (0.0006)
+treat x support_c2 2.61e-5 (3.49e-5) 1.2e-5 (3.36e-5)
+__________________ _________________ ________________
+S.E.: Clustered               by: nn           by: nn
+Observations                   3,992            4,406
+R2                           0.78795          0.77475
+Adj. R2                      0.78721          0.77403
+
+                         2019 Mayoral
+Dependent Var.:    no_buybel19_ballot
+                                     
+treat                -0.0085 (0.0079)
+treat x support_c     0.0002 (0.0005)
+treat x support_c2  2.74e-5 (3.26e-5)
+__________________ __________________
+S.E.: Clustered                by: nn
+Observations                    4,793
+R2                            0.76651
+Adj. R2                       0.76583
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1

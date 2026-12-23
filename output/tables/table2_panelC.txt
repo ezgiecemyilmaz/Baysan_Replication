@@ -1,0 +1,31 @@
+                             Overall                   Q1
+Dependent Var.: turn_buybel19_ballot turn_buybel19_ballot
+                                                         
+treat                  0.002 (0.003)       0.0005 (0.006)
+_______________ ____________________ ____________________
+S.E.: Clustered               by: nn               by: nn
+Observations                   4,793                1,096
+R2                           0.36034              0.38328
+Adj. R2                      0.35887              0.37874
+
+                                  Q2                   Q3
+Dependent Var.: turn_buybel19_ballot turn_buybel19_ballot
+                                                         
+treat                 0.015* (0.007)        0.004 (0.005)
+_______________ ____________________ ____________________
+S.E.: Clustered               by: nn               by: nn
+Observations                   1,191                1,274
+R2                           0.38412              0.34255
+Adj. R2                      0.37995              0.33839
+
+                                  Q4
+Dependent Var.: turn_buybel19_ballot
+                                    
+treat                -0.008* (0.003)
+_______________ ____________________
+S.E.: Clustered               by: nn
+Observations                   1,232
+R2                           0.33755
+Adj. R2                      0.33322
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
